@@ -1,0 +1,153 @@
+/**
+ * Tema customizado DP6 - Engenharia de Dados
+ */
+
+:root {
+  --ifm-color-primary: #00B4D8;
+  --ifm-color-primary-dark: #00a2c2;
+  --ifm-color-primary-darker: #0099b8;
+  --ifm-color-primary-darkest: #007e97;
+  --ifm-color-primary-light: #1abfde;
+  --ifm-color-primary-lighter: #26c4e0;
+  --ifm-color-primary-lightest: #4dd0e6;
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  --dp6-dark-bg: #0A2540;
+  --dp6-darker-bg: #0A0E14;
+  --dp6-accent: #00B4D8;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #00B4D8;
+  --ifm-color-primary-dark: #00a2c2;
+  --ifm-color-primary-darker: #0099b8;
+  --ifm-color-primary-darkest: #007e97;
+  --ifm-color-primary-light: #26c4e0;
+  --ifm-color-primary-lighter: #33c9e3;
+  --ifm-color-primary-lightest: #66d6ea;
+
+  --ifm-background-color: #0A0E14;
+  --ifm-background-surface-color: #0A2540;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--dp6-darker-bg);
+  border-bottom: 1px solid rgba(0, 180, 216, 0.2);
+}
+
+.navbar__title,
+.navbar__link {
+  color: #ffffff;
+}
+
+.navbar__link:hover {
+  color: var(--dp6-accent);
+}
+
+/* Footer */
+.footer--dark {
+  background-color: var(--dp6-darker-bg);
+}
+
+/* Hero customizado */
+.hero--dp6 {
+  background: linear-gradient(135deg, #0A2540 0%, #0A0E14 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero--dp6::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(0, 180, 216, 0.15) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero--dp6 .hero__title {
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero--dp6 .hero__subtitle {
+  color: #b8c5d6;
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 1.5rem auto;
+}
+
+.hero--dp6 .dp6-brand {
+  color: var(--dp6-accent);
+  font-weight: 800;
+}
+
+/* Botões customizados */
+.button--dp6 {
+  background-color: var(--dp6-accent);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+}
+
+.button--dp6:hover {
+  background-color: #00a2c2;
+  color: #ffffff;
+}
+
+.button--dp6-outline {
+  background-color: transparent;
+  color: var(--dp6-accent);
+  border: 2px solid var(--dp6-accent);
+  font-weight: 600;
+}
+
+.button--dp6-outline:hover {
+  background-color: var(--dp6-accent);
+  color: #ffffff;
+}
+
+/* Cards de features */
+.features-section {
+  padding: 4rem 0;
+  background-color: var(--ifm-background-color);
+}
+
+.feature-card {
+  background: var(--ifm-background-surface-color);
+  border: 1px solid rgba(0, 180, 216, 0.15);
+  border-radius: 12px;
+  padding: 2rem;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--dp6-accent);
+  box-shadow: 0 8px 24px rgba(0, 180, 216, 0.15);
+}
+
+.feature-card__icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.feature-card__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--ifm-heading-color);
+}
+
+.feature-card__description {
+  color: var(--ifm-color-emphasis-700);
+  line-height: 1.6;
+}
